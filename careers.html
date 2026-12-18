@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample careers page with the mooncrier jobs widget</title>
+<meta name="description" content="A made-up company careers page showing how the mooncrier jobs widget sits among a company's own words.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: #1d2433; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  a { color: inherit; }
+  .sample { background: #fff4d6; border-bottom: 1px solid #f0dfa8; color: #5b4a12; font-size: 14px; }
+  .sample div { max-width: 1040px; margin: 0 auto; padding: 9px 24px; display: flex; gap: 12px; justify-content: space-between; flex-wrap: wrap; }
+  .top { border-bottom: 1px solid #e7e9ee; }
+  .top div { max-width: 1040px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .logo { font-weight: 800; font-size: 20px; letter-spacing: -0.4px; text-decoration: none; }
+  .logo span { color: #2f6fed; }
+  nav { display: flex; gap: 22px; font-size: 15px; color: #4b5468; }
+  nav a { text-decoration: none; }
+  nav a.on { color: #1d2433; font-weight: 600; }
+  .hero { background: linear-gradient(180deg, #f2f6ff, #ffffff); }
+  .hero div, main, footer div { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .hero div { padding-top: 56px; padding-bottom: 40px; }
+  h1 { font-size: 42px; line-height: 1.1; letter-spacing: -1px; margin: 0 0 14px; }
+  .hero p { font-size: 19px; color: #4b5468; max-width: 620px; margin: 0; }
+  .perks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 34px 0 48px; }
+  .perks div { border: 1px solid #e7e9ee; border-radius: 12px; padding: 18px; }
+  .perks b { display: block; margin-bottom: 4px; }
+  .perks span { color: #4b5468; font-size: 15px; }
+  h2 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 6px; }
+  .open > p { color: #4b5468; margin: 0 0 20px; max-width: 640px; }
+  .line { margin: 56px 0 0; padding: 22px 0 0; border-top: 1px solid #e7e9ee; }
+  .line h3 { font-size: 15px; margin: 0 0 8px; }
+  pre { margin: 0; padding: 14px 16px; background: #f6f7f9; border: 1px solid #e7e9ee; border-radius: 8px; overflow-x: auto; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .line p { color: #4b5468; font-size: 14px; margin: 10px 0 0; }
+  footer { margin-top: 64px; border-top: 1px solid #e7e9ee; color: #6b7385; font-size: 14px; }
+  footer div { padding-top: 22px; padding-bottom: 40px; }
+  @media (max-width: 640px) { nav { display: none; } h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<div class="sample"><div><span><b>Sample page.</b> A made-up company. Its widget shows our example employer’s jobs, as yours would show your own.</span><a href="./">All examples</a></div></div>
+
+<div class="top"><div>
+  <a class="logo" href="#">Your<span>Company</span></a>
+  <nav><a href="#">About</a><a href="#">Our work</a><a class="on" href="#">Careers</a><a href="#">Contact</a></nav>
+</div></div>
+
+<section class="hero"><div>
+  <h1>Work with us</h1>
+  <p>We're a friendly team that cares about doing good work and looking after each other. If that sounds like you, take a look at our open roles.</p>
+</div></section>
+
+<main>
+  <div class="perks">
+    <div><b>Fair pay</b><span>Every role shows its pay range up front.</span></div>
+    <div><b>Paid training</b><span>Learn on the job, with time set aside for it.</span></div>
+    <div><b>Flexible hours</b><span>Shifts that fit around the rest of your life.</span></div>
+  </div>
+
+  <section class="open">
+    <h2>Open roles</h2>
+    <p>Pick a role to read more and apply.</p>
+    <script async src="https://mooncrier.com/widget.js" data-key="demo" data-around="off"></script>
+  </section>
+
+  <section class="line">
+    <h3>The line on this page</h3>
+    <pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-key="demo" data-around="off"&gt;&lt;/script&gt;</code></pre>
+    <p>On your own careers page, your line carries your own key and shows your jobs, kept up to date from that page. Here, <code>data-key="demo"</code> shows our example employer's jobs. Get your line at <a href="https://mooncrier.com/widget">mooncrier.com/widget</a>.</p>
+  </section>
+</main>
+
+<footer><div>YourCompany is a made-up company. This page is a sample from the <a href="./">mooncrier jobs widget tester</a>.</div></footer>
+</body>
+</html>

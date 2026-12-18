@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample college careers page with the mooncrier jobs widget</title>
+<meta name="description" content="A made-up college careers office page, in a dark design, showing the mooncrier jobs widget with part-time jobs for students.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0f1724; color: #e6e9ef; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  a { color: #9cc2ff; }
+  .sample { background: #fff4d6; color: #5b4a12; font-size: 14px; }
+  .sample a { color: #5b4a12; }
+  .sample div { max-width: 1040px; margin: 0 auto; padding: 9px 24px; display: flex; gap: 12px; justify-content: space-between; flex-wrap: wrap; }
+  .top { border-bottom: 1px solid #22304a; }
+  .top div { max-width: 1040px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; gap: 14px; }
+  .crest { width: 34px; height: 34px; border-radius: 8px; background: #f2b632; color: #0f1724; display: grid; place-items: center; font-weight: 800; }
+  .top b { font-size: 18px; }
+  .top span { color: #8f9bb3; font-size: 14px; }
+  main { max-width: 1040px; margin: 0 auto; padding: 44px 24px 0; }
+  h1 { font-size: 38px; line-height: 1.12; letter-spacing: -0.6px; margin: 0 0 12px; }
+  .lead { font-size: 18px; color: #b6bfd0; max-width: 640px; margin: 0 0 30px; }
+  .tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 0 0 40px; }
+  .tips div { background: #162238; border: 1px solid #22304a; border-radius: 12px; padding: 16px; font-size: 15px; color: #b6bfd0; }
+  .tips b { display: block; color: #e6e9ef; margin-bottom: 2px; }
+  h2 { font-size: 24px; margin: 0 0 6px; }
+  .jobs > p { color: #b6bfd0; margin: 0 0 18px; }
+  .line { margin: 52px 0 0; padding-top: 22px; border-top: 1px solid #22304a; }
+  .line h3 { font-size: 15px; margin: 0 0 8px; }
+  pre { color-scheme: dark; margin: 0; padding: 14px 16px; background: #162238; border: 1px solid #22304a; border-radius: 8px; overflow-x: auto; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #e6e9ef; }
+  .line p { color: #8f9bb3; font-size: 14px; margin: 10px 0 0; }
+  footer { max-width: 1040px; margin: 56px auto 0; padding: 22px 24px 40px; border-top: 1px solid #22304a; color: #8f9bb3; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="sample"><div><span><b>Sample page.</b> A made-up college, to show the widget on a dark site.</span><a href="./">All examples</a></div></div>
+
+<div class="top"><div><span class="crest">YC</span><div><b>Your College</b><br><span>Careers service</span></div></div></div>
+
+<main>
+  <h1>Part-time work while you study</h1>
+  <p class="lead">Local jobs that fit around lectures, picked for students: cafés, restaurants and kitchens near campus. The list below is new every morning.</p>
+
+  <div class="tips">
+    <div><b>Check your hours</b>See your course's guidance on paid work in term time.</div>
+    <div><b>Ask about evenings</b>Many cafés and restaurants hire for evening and weekend shifts.</div>
+    <div><b>Need help applying?</b>Book a CV check with the careers team.</div>
+  </div>
+
+  <section class="jobs">
+    <h2>Jobs near campus</h2>
+    <p>Café, restaurant and kitchen jobs in Chicago.</p>
+    <script async src="https://mooncrier.com/widget.js" data-paper="chicago" data-sections="hospitality,kitchen" data-theme="dark"></script>
+  </section>
+
+  <section class="line">
+    <h3>The line on this page</h3>
+    <pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="chicago" data-sections="hospitality,kitchen" data-theme="dark"&gt;&lt;/script&gt;</code></pre>
+    <p>Dark, and only the sections students look for. Use <code>data-theme="auto"</code> to follow each visitor's device instead. Choose your own at <a href="https://mooncrier.com/widget?for=paper">mooncrier.com/widget</a>.</p>
+  </section>
+</main>
+
+<footer>Your College is a made-up college. This page is a sample from the <a href="./">mooncrier jobs widget tester</a>.</footer>
+</body>
+</html>

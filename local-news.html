@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample local news site with the mooncrier jobs widget</title>
+<meta name="description" content="A made-up local news site showing the mooncrier jobs widget in its sidebar: a city's newest jobs, kept up to date every morning.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: #222; font: 17px/1.6 Georgia, "Times New Roman", serif; }
+  a { color: inherit; }
+  .sample { background: #fff4d6; border-bottom: 1px solid #f0dfa8; color: #5b4a12; font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .sample div { max-width: 1120px; margin: 0 auto; padding: 9px 24px; display: flex; gap: 12px; justify-content: space-between; flex-wrap: wrap; }
+  .mast { max-width: 1120px; margin: 0 auto; padding: 26px 24px 0; text-align: center; }
+  .mast a { font: 700 40px/1 Georgia, serif; letter-spacing: -1px; text-decoration: none; }
+  .mast p { margin: 6px 0 0; color: #777; font: italic 15px/1.4 Georgia, serif; }
+  .sections { max-width: 1120px; margin: 18px auto 0; padding: 0 24px; }
+  .sections div { border-top: 3px solid #222; border-bottom: 1px solid #ccc; padding: 9px 0; display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; font: 600 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; }
+  .sections a { text-decoration: none; }
+  .page { max-width: 1120px; margin: 30px auto 0; padding: 0 24px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; }
+  article h1 { font-size: 36px; line-height: 1.15; margin: 0 0 10px; }
+  .by { color: #777; font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; margin: 0 0 22px; }
+  .pic { aspect-ratio: 16 / 9; background: linear-gradient(135deg, #cfd8d3, #e9ece4); border-radius: 4px; margin: 0 0 22px; }
+  article p { margin: 0 0 16px; }
+  aside h2 { font: 700 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; border-top: 3px solid #222; padding-top: 9px; margin: 0 0 4px; }
+  aside > p { color: #666; font-size: 15px; margin: 0 0 12px; }
+  .more { margin-top: 34px; }
+  .more h2 { margin-bottom: 10px; }
+  .more a { display: block; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #e3e3e3; font-weight: 700; line-height: 1.3; }
+  .line { max-width: 1120px; margin: 48px auto 0; padding: 22px 24px 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .line div { border-top: 1px solid #ccc; padding-top: 22px; }
+  .line h3 { font-size: 15px; margin: 0 0 8px; }
+  pre { margin: 0; padding: 14px 16px; background: #f6f6f4; border: 1px solid #e3e3e3; border-radius: 8px; overflow-x: auto; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .line p { color: #666; font-size: 14px; margin: 10px 0 0; }
+  footer { max-width: 1120px; margin: 48px auto 0; padding: 22px 24px 40px; color: #777; font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; border-top: 1px solid #ccc; }
+  @media (max-width: 860px) { .page { grid-template-columns: 1fr; } .mast a { font-size: 32px; } }
+</style>
+</head>
+<body>
+<div class="sample"><div><span><b>Sample page.</b> A made-up local news site, to show the widget in a sidebar.</span><a href="./">All examples</a></div></div>
+
+<header class="mast"><a href="#">Your Town News</a><p>News from around town, every day</p></header>
+<nav class="sections"><div><a href="#">News</a><a href="#">Sport</a><a href="#">What's on</a><a href="#">Food</a><a href="#">Jobs</a></div></nav>
+
+<div class="page">
+  <article>
+    <h1>Riverside market moves to Saturdays from the new year</h1>
+    <p class="by">By a staff reporter</p>
+    <div class="pic" role="img" aria-label="A placeholder picture"></div>
+    <p>The weekly market by the river will move from Thursdays to Saturdays from January, the organisers said, after traders asked for a day when more people are off work.</p>
+    <p>Stalls will open at 9am and close at 3pm. The organisers said they expect around forty traders each week, with more food stalls in the summer.</p>
+    <p>A local baker who has sold at the market for six years said the change would help. "Saturday is when families come out," she said. "We'll need extra hands on the stall."</p>
+    <p>Parking on the river road will be free for the first two hours on market days.</p>
+  </article>
+
+  <aside>
+    <h2>Jobs near you</h2>
+    <p>New local jobs every morning at 6.</p>
+    <script async src="https://mooncrier.com/widget.js" data-paper="manchester" data-sections="hospitality,kitchen,retail" data-height="560"></script>
+    <div class="more">
+      <h2>Most read</h2>
+      <a href="#">New bus timetable starts on Monday</a>
+      <a href="#">Library opens on Sundays this winter</a>
+      <a href="#">Town team through to the cup's next round</a>
+    </div>
+  </aside>
+</div>
+
+<section class="line"><div>
+  <h3>The line on this page</h3>
+  <pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="manchester" data-sections="hospitality,kitchen,retail" data-height="560"&gt;&lt;/script&gt;</code></pre>
+  <p>Manchester's newest jobs in hospitality, kitchens and shops, in a window that scrolls inside the sidebar. Any site can use it: no key, nothing to sign up for. Choose your own at <a href="https://mooncrier.com/widget?for=paper">mooncrier.com/widget</a>.</p>
+</div></section>
+
+<footer>Your Town News is a made-up site. This page is a sample from the <a href="./">mooncrier jobs widget tester</a>.</footer>
+</body>
+</html>

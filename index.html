@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mooncrier jobs widget: tester</title>
+<meta name="description" content="Live examples of the mooncrier jobs widget: a city's newest jobs on any website, new every morning. Copy a line and paste it into your page.">
+<style>
+  :root { --paper: #faf9f6; --ink: #161616; --ink-2: #555; --rule: #dedbd4; --red: #d4321f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  a { color: inherit; }
+  header, main, footer { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header { padding-top: 40px; padding-bottom: 8px; }
+  .name { font-family: "Courier Prime", "Courier New", Courier, monospace; font-weight: 700; font-size: 30px; letter-spacing: -0.5px; text-decoration: none; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 18px 0 10px; }
+  h1 em { font-style: normal; color: var(--red); }
+  .lead { font-size: 18px; color: var(--ink-2); max-width: 640px; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 6px; }
+  section { border-top: 1px solid var(--rule); padding: 34px 0; }
+  section > p { color: var(--ink-2); margin: 0 0 14px; max-width: 640px; }
+  .code { position: relative; margin: 0 0 18px; }
+  pre { margin: 0; padding: 14px 16px; padding-right: 84px; background: #fff; border: 1px solid var(--rule); border-radius: 8px; overflow-x: auto; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .copy { position: absolute; top: 9px; right: 9px; font: 600 13px/1 inherit; font-family: inherit; padding: 7px 10px; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); cursor: pointer; }
+  .copy:hover { border-color: var(--ink); }
+  .demo { background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 18px; }
+  .demo.narrow { max-width: 300px; }
+  .demo.dark { background: #14161b; border-color: #14161b; color: #e8e6e1; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); }
+  th { font-size: 13px; color: var(--ink-2); font-weight: 600; }
+  td code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; }
+  .samples { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .samples a { display: block; height: 100%; padding: 16px; background: #fff; border: 1px solid var(--rule); border-radius: 10px; text-decoration: none; }
+  .samples a:hover { border-color: var(--ink); }
+  .samples b { display: block; margin-bottom: 4px; }
+  .samples span { color: var(--ink-2); font-size: 15px; }
+  footer { border-top: 1px solid var(--rule); padding-top: 22px; padding-bottom: 48px; color: var(--ink-2); font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="name" href="https://mooncrier.com">mooncrier</a>
+  <h1>The jobs widget <em>tester</em></h1>
+  <p class="lead">Live local jobs on any website, new every morning at 6. Copy a line, paste it into your page, and the jobs keep themselves up to date. Every example below is live.</p>
+</header>
+
+<main>
+  <section>
+    <span class="tag">Example 1</span>
+    <h2>A city's newest jobs</h2>
+    <p>The latest jobs in one city, under their section headings.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="london"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo"><script async src="https://mooncrier.com/widget.js" data-paper="london"></script></div>
+  </section>
+
+  <section>
+    <span class="tag">Example 2</span>
+    <h2>One kind of work</h2>
+    <p>Only the sections you choose: here, care and health jobs in New York.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="new-york" data-sections="care"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo"><script async src="https://mooncrier.com/widget.js" data-paper="new-york" data-sections="care"></script></div>
+  </section>
+
+  <section>
+    <span class="tag">Example 3</span>
+    <h2>Dark, in two columns</h2>
+    <p>For a dark page. Use <code>data-theme="auto"</code> to follow each visitor's device instead.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="manchester" data-theme="dark" data-columns="2"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo dark"><script async src="https://mooncrier.com/widget.js" data-paper="manchester" data-theme="dark" data-columns="2"></script></div>
+  </section>
+
+  <section>
+    <span class="tag">Example 4</span>
+    <h2>A fixed-height window</h2>
+    <p>The widget keeps the height you give it, and the jobs scroll inside.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="dublin" data-height="420"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo"><script async src="https://mooncrier.com/widget.js" data-paper="dublin" data-height="420"></script></div>
+  </section>
+
+  <section>
+    <span class="tag">Example 5</span>
+    <h2>The jobs alone</h2>
+    <p>No faded neighbouring ads around the window.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="sydney" data-surroundings="off"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo"><script async src="https://mooncrier.com/widget.js" data-paper="sydney" data-surroundings="off"></script></div>
+  </section>
+
+  <section>
+    <span class="tag">Example 6</span>
+    <h2>One narrow column</h2>
+    <p>For a slim sidebar: one column, each section's jobs under its heading, in a window that scrolls.</p>
+    <div class="code"><pre><code>&lt;script async src="https://mooncrier.com/widget.js" data-paper="glasgow" data-columns="1" data-height="520"&gt;&lt;/script&gt;</code></pre><button class="copy" type="button">Copy</button></div>
+    <div class="demo narrow"><script async src="https://mooncrier.com/widget.js" data-paper="glasgow" data-columns="1" data-height="520"></script></div>
+  </section>
+
+  <section>
+    <h2>On real-looking pages</h2>
+    <p>The widget inside made-up sites, to see how it sits among other words and designs.</p>
+    <ul class="samples">
+      <li><a href="careers.html"><b>A company careers page</b><span>Open roles under the company's own words, its jobs alone.</span></a></li>
+      <li><a href="local-news.html"><b>A local news site</b><span>Jobs near you in the sidebar, in a window that scrolls.</span></a></li>
+      <li><a href="college.html"><b>A college careers office</b><span>Part-time jobs for students, on a dark site.</span></a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your own company's jobs</h2>
+    <p>To show only your jobs on your careers page, get your own line, with its key, at <a href="https://mooncrier.com/widget">mooncrier.com/widget</a>. One email to an address at your company's domain turns it on. Your jobs are circled in red among other local jobs, or shown alone.</p>
+  </section>
+
+  <section>
+    <h2>Settings</h2>
+    <p>Add any of these to the line.</p>
+    <table>
+      <tr><th>Setting</th><th>What it does</th></tr>
+      <tr><td><code>data-paper="london"</code></td><td>Which city's jobs to show, named as in its address on mooncrier, such as mooncrier.com/e/london.</td></tr>
+      <tr><td><code>data-sections="kitchen,retail"</code></td><td>Only jobs in these sections. All sections without it.</td></tr>
+      <tr><td><code>data-theme="dark"</code></td><td>Dark, or <code>"auto"</code> to follow each visitor's device. Light without it.</td></tr>
+      <tr><td><code>data-columns="3"</code></td><td>At most this many columns. Fewer on small screens.</td></tr>
+      <tr><td><code>data-height="600"</code></td><td>A fixed-height window that scrolls inside. Without it, the widget grows to fit.</td></tr>
+      <tr><td><code>data-surroundings="off"</code></td><td>No faded neighbouring ads around the window.</td></tr>
+      <tr><td><code>data-empty="hide"</code></td><td>With no open jobs, the widget takes no room on your page.</td></tr>
+      <tr><td><code>data-link="off"</code></td><td>No "Trouble viewing? Open in mooncrier" line under the window.</td></tr>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <a href="https://mooncrier.com">mooncrier</a> has free local job listings for the UK, Ireland, the US, Canada, Australia and New Zealand, new in each city every morning at 6. The examples on this page are free to copy.
+</footer>
+
+<script>
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.parentNode.querySelector('code').textContent;
+      (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+      }, function () { b.textContent = 'Select it'; });
+    });
+  });
+</script>
+</body>
+</html>
