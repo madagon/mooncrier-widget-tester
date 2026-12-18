@@ -43,9 +43,10 @@ The widget inside made-up sites:
 | `data-theme="dark"` | Dark, or `"auto"` to follow each visitor's device. Light without it. |
 | `data-columns="3"` | At most this many columns. Fewer on small screens. |
 | `data-height="600"` | A fixed-height window that scrolls inside. Without it, the widget grows to fit. |
-| `data-surroundings="off"` | No faded neighbouring ads around the window. |
+| `data-surroundings="off"` | No cut-off neighbouring ads around the window. |
+| `data-corners="rounded"` | Rounded corners. Square without it. |
+| `data-border="none"` | No line round the widget. A thin line without it. |
 | `data-empty="hide"` | With no open jobs, the widget takes no room on your page. |
-| `data-link="off"` | No "Trouble viewing? Open in mooncrier" line under the window. |
 
 ## About
 
