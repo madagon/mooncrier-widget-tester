@@ -30,7 +30,10 @@ To show only your own company's jobs on your careers page, get your line, with i
 
 The widget inside made-up sites:
 
-- [A company careers page](https://madagon.github.io/mooncrier-widget-tester/careers.html): open roles under the company's own words.
+- [A careers page, jobs only on mooncrier](https://madagon.github.io/mooncrier-widget-tester/careers.html): the widget is the company's whole job list.
+- [A careers page with its own list](https://madagon.github.io/mooncrier-widget-tester/careers-sidebar.html): the company's own list, and the widget one column wide at its side.
+- [A hiring box on a home page](https://madagon.github.io/mooncrier-widget-tester/careers-home.html): two columns, rounded, and gone by itself when no job is open.
+- [A careers page among local jobs](https://madagon.github.io/mooncrier-widget-tester/careers-around.html): the company's jobs circled in red among other jobs nearby.
 - [A local news site](https://madagon.github.io/mooncrier-widget-tester/local-news.html): jobs near you in the sidebar, in a window that scrolls.
 - [A college careers office](https://madagon.github.io/mooncrier-widget-tester/college.html): part-time jobs for students, on a dark site.
 
